@@ -8,6 +8,15 @@
   "columns": [],
   "posts": [
     {
+      "id": "smc-printf",
+      "type": "note",
+      "title": "SMC 复现：让一段加密代码在运行时打印",
+      "date": "2026-11-29",
+      "tags": ["逆向", "SMC"],
+      "excerpt": "把一段加密的机器码写进内存，运行时解密、补地址、改权限、刷缓存，最后当函数调用——六步走完自修改代码，附完整 C 代码与机器码布局。",
+      "file": "content/posts/smc-printf.md"
+    },
+    {
       "id": "re-upx",
       "type": "note",
       "title": "手工脱壳（UPX）",
