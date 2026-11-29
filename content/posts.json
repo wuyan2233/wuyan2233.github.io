@@ -5,18 +5,7 @@
     "github": "https://github.com/wuyan2233",
     "repo": "https://github.com/wuyan2233/wuyan2233.github.io"
   },
-  "columns": [
-    {
-      "id": "build-a-blog",
-      "name": "从零手写一个博客",
-      "desc": "不用框架、不做构建，从信息架构开始，一点一点把这个站点搭起来。三篇：结构、渲染、换肤。"
-    },
-    {
-      "id": "color-and-ui",
-      "name": "颜色与界面",
-      "desc": "关于配色、对比度与动效的三次练习。大部分结论来自反复调整，而不是理论。"
-    }
-  ],
+  "columns": [],
   "posts": [
     {
       "id": "re-upx",
@@ -26,126 +15,6 @@
       "tags": ["逆向", "脱壳"],
       "excerpt": "用 x64dbg 找 OEP、Scylla 修复 IAT、CFF 处理重定位与 ASLR：一次最朴素的 UPX 脱壳全过程，附九张截图。",
       "file": "content/posts/re-upx.md"
-    },
-    {
-      "id": "why-two-backgrounds",
-      "type": "note",
-      "title": "为什么要做两套背景",
-      "date": "2026-11-04",
-      "tags": ["设计", "随笔"],
-      "excerpt": "同一套内容，两个完全不同的样子：一边是深空，一边是山水。做这件事的成本比想象中高，但值得。",
-      "file": "content/posts/why-two-backgrounds.md"
-    },
-    {
-      "id": "twenty-second-galaxy",
-      "type": "note",
-      "title": "二十秒的星空",
-      "date": "2026-11-01",
-      "tags": ["性能", "视频"],
-      "excerpt": "把一段五分钟、四百兆的星云素材，压成一点五兆的网页背景，中间只做了四件事。",
-      "file": "content/posts/twenty-second-galaxy.md"
-    },
-    {
-      "id": "client-side-search",
-      "type": "note",
-      "title": "前端搜索能有多快",
-      "date": "2026-10-29",
-      "tags": ["JavaScript", "实现"],
-      "excerpt": "没有后端，也没有索引服务。把几万字塞进浏览器，边打边搜，延迟大约是一帧。",
-      "file": "content/posts/client-side-search.md"
-    },
-    {
-      "id": "about-typefaces",
-      "type": "note",
-      "title": "字体这件事，我纠结了三天",
-      "date": "2026-10-26",
-      "tags": ["字体", "设计"],
-      "excerpt": "中文网页字体动辄几兆。最后的方案很朴素：不下载字体，把系统自带的宋体用对。",
-      "file": "content/posts/about-typefaces.md"
-    },
-    {
-      "id": "is-static-worth-it",
-      "type": "note",
-      "title": "静态博客到底值不值",
-      "date": "2026-10-23",
-      "tags": ["随笔", "取舍"],
-      "excerpt": "省下的是服务器和运维，付出的是写作时多按的那几行命令。这笔账我算了一遍。",
-      "file": "content/posts/is-static-worth-it.md"
-    },
-    {
-      "id": "tools-i-use",
-      "type": "note",
-      "title": "我常用的几个工具",
-      "date": "2026-10-20",
-      "tags": ["工具"],
-      "excerpt": "不多，五六个。写字、压视频、量间距、看性能，各司其职。",
-      "file": "content/posts/tools-i-use.md"
-    },
-    {
-      "id": "build-blog-1",
-      "type": "column",
-      "column": "build-a-blog",
-      "index": 1,
-      "title": "先定分区，再谈样式",
-      "date": "2026-10-18",
-      "tags": ["信息架构", "设计"],
-      "excerpt": "主页、笔记、专栏、归档、标签、搜索——这六项定下来之后，剩下的设计才有依据。",
-      "file": "content/posts/build-blog-1.md"
-    },
-    {
-      "id": "build-blog-2",
-      "type": "column",
-      "column": "build-a-blog",
-      "index": 2,
-      "title": "手写一个 Markdown 渲染器",
-      "date": "2026-10-15",
-      "tags": ["JavaScript", "实现"],
-      "excerpt": "不引库，用一百多行把 Markdown 变成页面，顺便把代码块染上颜色。",
-      "file": "content/posts/build-blog-2.md"
-    },
-    {
-      "id": "build-blog-3",
-      "type": "column",
-      "column": "build-a-blog",
-      "index": 3,
-      "title": "换肤：一套结构，两套视觉",
-      "date": "2026-10-12",
-      "tags": ["CSS", "实现"],
-      "excerpt": "变量负责颜色，结构负责骨架，组件负责气质。三件事分开之后，换肤就变成了一次赋值。",
-      "file": "content/posts/build-blog-3.md"
-    },
-    {
-      "id": "color-1",
-      "type": "column",
-      "column": "color-and-ui",
-      "index": 1,
-      "title": "从一张照片里取配色",
-      "date": "2026-10-09",
-      "tags": ["配色", "设计"],
-      "excerpt": "樱花、雾、墨色的屋檐、灯笼的红。把一张图拆成五个角色，颜色就不会乱。",
-      "file": "content/posts/color-1.md"
-    },
-    {
-      "id": "color-2",
-      "type": "column",
-      "column": "color-and-ui",
-      "index": 2,
-      "title": "深色界面的对比度",
-      "date": "2026-10-06",
-      "tags": ["配色", "可读性"],
-      "excerpt": "深色不等于纯黑，浅色文字也不等于纯白。差一点点，眼睛舒服很多。",
-      "file": "content/posts/color-2.md"
-    },
-    {
-      "id": "color-3",
-      "type": "column",
-      "column": "color-and-ui",
-      "index": 3,
-      "title": "动效的克制",
-      "date": "2026-10-03",
-      "tags": ["动效", "体验"],
-      "excerpt": "星子、落樱、换肤时的一次光晕。动效该做的事只有一件：让变化看起来是连续的。",
-      "file": "content/posts/color-3.md"
     }
   ]
 }

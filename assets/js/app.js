@@ -205,6 +205,10 @@
     var host = document.getElementById('columns');
     loadManifest().then(function (data) {
       var cols = (data.columns || []);
+      if (!cols.length) {
+        host.innerHTML = '<div class="empty">还没有专栏。等一个值得写成系列的题目。</div>';
+        return;
+      }
       host.innerHTML = cols.map(function (c) {
         var parts = data.posts.filter(function (p) { return p.column === c.id; }).sort(function (a, b) {
           return (a.index || 0) - (b.index || 0);
