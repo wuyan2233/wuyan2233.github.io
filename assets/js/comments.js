@@ -14,17 +14,24 @@
     return (theme || root.getAttribute('data-theme')) === 'guofeng' ? 'light' : 'dark_dimmed';
   }
 
+  function hide() {
+    var section = document.getElementById('comments');
+    if (section) section.hidden = true;
+  }
+
   function placeholder(cfg) {
-    var repo = (cfg && cfg.repo) || 'wuyan2233/wuyan2233.github.io';
+    var ready = !!(cfg && cfg.repoId && cfg.categoryId);
     host.innerHTML =
       '<div class="comments__setup">' +
-      '<b>评论还没接通。</b>还差两步 GitHub 侧配置：' +
+      '<b>评论还没接通。</b>' +
+      (ready
+        ? '配置已就绪，只差给仓库安装 giscus App。'
+        : '还差两步 GitHub 侧配置：') +
       '<ol>' +
-      '<li>仓库 <code>Settings → General → Features</code> 勾选 <code>Discussions</code></li>' +
-      '<li>打开 <code>giscus.app</code>，填入仓库 <code>' + repo + '</code>，' +
-      '授权 giscus App，选一个分类（如 Announcements / General），' +
-      '把页面给出的 <code>data-repo-id</code> 与 <code>data-category-id</code> 填进 ' +
-      '<code>content/comments.json</code></li>' +
+      (ready ? '' :
+        '<li>仓库 <code>Settings → General → Features</code> 勾选 <code>Discussions</code></li>' +
+        '<li>打开 <code>giscus.app</code> 取 <code>data-category-id</code>，填进 <code>content/comments.json</code></li>') +
+      '<li>安装 <code>giscus</code> App：<code>https://github.com/apps/giscus/installations/new</code></li>' +
       '</ol>' +
       '</div>';
   }
@@ -70,19 +77,15 @@
   fetch('content/comments.json', { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (cfg) {
-      if (cfg && cfg.repoId && cfg.categoryId) {
+      if (cfg && cfg.enabled && cfg.repoId && cfg.categoryId) {
         mount(cfg);
       } else if (isLocal) {
         placeholder(cfg);
       } else {
-        var section = document.getElementById('comments');
-        if (section) section.hidden = true;
+        hide();
       }
     })
-    .catch(function () {
-      var section = document.getElementById('comments');
-      if (section) section.hidden = true;
-    });
+    .catch(function () { hide(); });
 
   document.addEventListener('themechange', function (e) {
     syncTheme(e.detail.theme);

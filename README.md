@@ -121,29 +121,31 @@ Windows 也可以双击 `serve.cmd`，然后打开 http://localhost:8080
 
 文字与代码可自由取用，署名与否皆可。
 
+
 ## 评论（giscus）
 
 文章底部接的是 [giscus](https://giscus.app/)，评论存在仓库的 GitHub Discussions 里：支持 Markdown、嵌套回复、👍 reaction 点赞，不需要自建后端。
 
-配置文件：content/comments.json
+配置文件：`content/comments.json`
 
-`json
+```json
 {
+  "enabled": false,
   "provider": "giscus",
   "repo": "wuyan2233/wuyan2233.github.io",
   "repoId": "R_kgDOViaPWw",
   "category": "Announcements",
-  "categoryId": "",
+  "categoryId": "DIC_kwDOViaPW84DMdNp",
   "termPrefix": "post:"
 }
-`
+```
 
-epoId 已填好，**还差 categoryId**，三步搞定：
+当前状态：**Discussions 已开启、repoId 与 categoryId 已填好**，只差最后一步——
 
-1. 仓库 **Settings → General → Features**，勾选 **Discussions**
-2. 打开 https://giscus.app/zh-CN ，在「仓库」里填 wuyan2233/wuyan2233.github.io，按提示给仓库安装 **giscus App**
-3. 页面下方「Discussion 分类」选一个分类，复制生成的 data-category-id（形如 DIC_kwDOViaPWw4C...），填进上面的 categoryId
+给仓库安装 **giscus App**：https://github.com/apps/giscus/installations/new
 
-填好后推送，评论框就会出现。两条主题会自动切换：山水用 light，深空用 dark_dimmed。
+安装完成后，把 `"enabled": false` 改成 `true` 并推送，评论框就会出现在每篇文章底部。
 
-> 没配置时，线上不会显示评论区块（本地预览会显示一段配置提示）。
+- 每篇文章对应一个讨论，标题是 `post:<文章id>`
+- 主题会自动跟随站点：山水用 `light`，深空用 `dark_dimmed`
+- 未启用时线上不显示评论区块；本地预览会显示配置提示
