@@ -120,32 +120,3 @@ Windows 也可以双击 `serve.cmd`，然后打开 http://localhost:8080
 ## 许可
 
 文字与代码可自由取用，署名与否皆可。
-
-
-## 评论（giscus）
-
-文章底部接的是 [giscus](https://giscus.app/)，评论存在仓库的 GitHub Discussions 里：支持 Markdown、嵌套回复、👍 reaction 点赞，不需要自建后端。
-
-配置文件：`content/comments.json`
-
-```json
-{
-  "enabled": false,
-  "provider": "giscus",
-  "repo": "wuyan2233/wuyan2233.github.io",
-  "repoId": "R_kgDOViaPWw",
-  "category": "Announcements",
-  "categoryId": "DIC_kwDOViaPW84DMdNp",
-  "termPrefix": "post:"
-}
-```
-
-当前状态：**Discussions 已开启、repoId 与 categoryId 已填好**，只差最后一步——
-
-给仓库安装 **giscus App**：https://github.com/apps/giscus/installations/new
-
-安装完成后，把 `"enabled": false` 改成 `true` 并推送，评论框就会出现在每篇文章底部。
-
-- 每篇文章对应一个讨论，标题是 `post:<文章id>`
-- 主题会自动跟随站点：山水用 `light`，深空用 `dark_dimmed`
-- 未启用时线上不显示评论区块；本地预览会显示配置提示
