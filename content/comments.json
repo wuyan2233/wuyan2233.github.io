@@ -1,0 +1,12 @@
+{
+  "provider": "giscus",
+  "repo": "wuyan2233/wuyan2233.github.io",
+  "repoId": "R_kgDOViaPWw",
+  "category": "Announcements",
+  "categoryId": "",
+  "termPrefix": "post:",
+  "themes": {
+    "cosmos": "dark_dimmed",
+    "guofeng": "light"
+  }
+}
